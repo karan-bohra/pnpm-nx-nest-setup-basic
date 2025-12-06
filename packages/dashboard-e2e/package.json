@@ -1,0 +1,10 @@
+{
+  "name": "@splitfox-platform/dashboard-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@splitfox-platform/dashboard"
+    ]
+  }
+}

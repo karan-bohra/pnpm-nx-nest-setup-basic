@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/api-e2e"
+    },
+    {
+      "path": "./packages/api"
+    },
+    {
+      "path": "./packages/dashboard-e2e"
+    },
+    {
+      "path": "./packages/dashboard"
+    },
+    {
+      "path": "./packages/ui-components"
+    },
+    {
+      "path": "./packages/platform-types"
+    }
+  ]
+}
